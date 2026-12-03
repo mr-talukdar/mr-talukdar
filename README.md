@@ -135,8 +135,7 @@ My brain runs on **ADHD hyperfocus** — when something clicks, I build for hour
 ## 📊 proof I actually commit code
 
 *(and don't just talk about it on Twitter)*
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/mr-talukdar?cardType=level&theme=gotham&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+<figure><embed src="https://wakatime.com/share/@ea79dfce-c61b-4b57-8dde-a0ed4a2e892b/c677ce8c-f898-47ce-9088-5e8de0755b0c.svg"></embed></figure>
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=mr-talukdar&layout=compact&langs_count=8&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=mr-talukdar&layout=compact&langs_count=8&theme=transparent)
 
 
