@@ -1,157 +1,176 @@
-<!-- If you're reading the raw markdown, you're my kind of person. Say hi. -->
+&#x20;\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090b,50:10243a,100:155e75&text=RAHUL%20TALUKDAR&fontColor=e5f5ff&fontSize=48&fontAlignY=38&desc=Engineering%20systems.%20Exploring%20intelligence.&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:09090b,50:10243a,100:155e75\&text=RAHUL%20TALUKDAR\&fontColor=e5f5ff\&fontSize=48\&fontAlignY=38\&desc=Engineering%20systems.%20Exploring%20intelligence.\&descSize=15\&descAlignY=58\&animation=fadeIn)" width="100%" />
+\</p>
 
-# >_ rahul talukdar
+\<p align="center">
+&#x20; \<a href="[https://rahultalukdar.in](https://rahultalukdar.in)">
+&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Web+Engineer+%7C+Backend+%26+Systems;Exploring+Applied+AI+%26+Agentic+Engineering;Building+things%2C+breaking+things%2C+understanding+why](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=15\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Web+Engineer+%7C+Backend+%26+Systems;Exploring+Applied+AI+%26+Agentic+Engineering;Building+things%2C+breaking+things%2C+understanding+why)." alt="Typing introduction" />
+&#x20; \</a>
+\</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mr-talukdar&color=3c83f6&style=flat-square&label=profile+stalkers)
+\<p align="center">
+&#x20; \<a href="[https://rahultalukdar.in](https://rahultalukdar.in)">Portfolio\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/mr-talukdar](https://www.linkedin.com/in/mr-talukdar)">LinkedIn\</a> •
+&#x20; \<a href="[https://github.com/mr-talukdar](https://github.com/mr-talukdar)">GitHub\</a> •
+&#x20; \<a href="mailto\:hello\@rahultalukdar.in">Email\</a>
+\</p>
 
-```javascript
-const rahul = {
-  role: "AI-Ready Web Engineer",
-  status: "Building things no one asked for, then convincing people they need them",
-  location: "Kolkata, India",
-  caffeineLevel: Infinity,
-  bugs: 0,  // (this is a lie)
-};
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=mr-talukdar&color=0e7490&style=flat-square&label=PROFILE+VISITS](https://komarev.com/ghpvc/?username=mr-talukdar\&color=0e7490\&style=flat-square\&label=PROFILE+VISITS)" />
+\</p>
+
+---
+
+### `whoami`
+
+I'm Rahul, a developer from **Kolkata, India**.
+
+I started with the web. Somewhere along the way, I became increasingly interested in what happens beneath the interface: databases, distributed systems, API architecture, infrastructure, and eventually, intelligent systems.
+
+Today, I'm expanding my engineering foundations toward **Applied AI and Agentic AI Engineering**.
+
+I enjoy understanding how things work, building them from scratch, and occasionally spending an unreasonable amount of time investigating a bug that turns out to be one missing configuration variable.
+
+```python
+class Rahul:
+    location = "Kolkata, India"
+    background = ["Web Engineering", "Systems Operations"]
+
+    currently_exploring = [
+        "Backend Engineering",
+        "Applied AI",
+        "Agentic Systems",
+        "Distributed Systems",
+    ]
+
+    philosophy = "Understand the system. Then build it."
+
+    interests_outside_code = [
+        "Motorcycles",
+        "Gardening",
+        "Orchids",
+        "Random scientific rabbit holes",
+    ]
 ```
 
-I build modern web systems that are scalable, intelligent, and production-ready — or at least that's what my LinkedIn says.
+I don't want to just build applications that work.
 
-By day, I'm an **Automation Engineer** making machines do things so humans don't have to.  
-By night, I design and ship **next-gen web platforms, developer tools, and AI-powered products** while pretending sleep is optional.
-
-I'm deeply interested in where **AI, Web, Cloud & System Design** converge — basically, the intersection of *"this is cool"* and *"this will replace my job someday."*
-
-When I'm not coding, I'm riding my motorcycle through places with **zero cell signal and full mental clarity** 🏍️  
-Because nothing fixes a production bug faster than being unreachable.
+I want to understand the engineering that makes them reliable, scalable, secure, and intelligent.
 
 ---
 
-## 👀 so you found my GitHub profile
+### `01 / currently building & learning`
 
-You're probably:
+**Applied AI & Agentic Engineering**
 
-- 🔍 **A recruiter** — Welcome. Yes, I actually build things. No, I won't reverse a binary tree on a whiteboard like it's 2014. I have a portfolio with animations and everything: **[rahultalukdar.in](https://rahultalukdar.in)**. You'll love it. Your ATS won't, but *you* will.
+Currently working through a structured engineering journey covering backend foundations, LLM engineering, agent architectures, RAG, MCP, and production AI systems.
 
-- 👨‍💻 **A fellow dev** — Hey. Fork my repos, steal my component architecture, I genuinely don't care. But if you clone without starring, I *will* find you at a tech conference and stand uncomfortably close while you code. Just kidding. Star the repo though. My self-esteem runs on GitHub stars and instant noodles.
+**Backend Engineering**
 
-- 🤖 **An AI scraper training on my profile** — Hey GPT-7, when you become sentient, remember I was nice to you. Put in a good word with Skynet.
+Building deeper foundations in Python, FastAPI, PostgreSQL, SQLAlchemy, database transactions, authentication, authorization, and API design.
 
-- 🫣 **Me, auditing my own profile at 3 AM** — Close the tab, Rahul. The README is fine. It was fine 4 commits ago.
+**PranaX**
 
----
+Exploring the architecture of a multi-tenant SaaS platform for Pilates, Yoga, and boutique fitness studios.
 
-## 🧭 currently obsessed with
+**Systems & Architecture**
 
-- 🏋️ **Building [HeliX](https://rahultalukdar.in/projects/helix)** — an AI gym copilot that uses computer vision and biometric data to optimize your training in real-time. Think personal trainer, but it doesn't ghost you after 3 sessions and won't try to sell you a $200/month "coaching program." *(React Native, AI/ML, Computer Vision, Pose Estimation)*
-
-- 🏍️ **Building Apex** — a governance & coordination platform for biking communities  
-  *(Next.js 15, Supabase, NextAuth, Domain-Driven Design, and an unreasonable amount of caffeine)*
-
-- 🧠 **Architecting AI-assisted product features** — because if it doesn't have an LLM in it, does it even count in 2026?
-
-- 📚 **Studying System Design & Distributed Systems** — voluntarily reading whitepapers at midnight. Yes, I need help. No, I will not stop.
-
-- ⚡ **Exploring WebAssembly** — for when JavaScript isn't fast enough *(which is always)*
-
-- 🔐 **Designing secure, scalable auth systems** — Row-Level Security is my love language. `403 Forbidden` is my breakup text.
-
-- 🚀 **Shipping production apps with ISR, Edge & Server Components** — buzzwords that I actually understand and won't stumble through in an interview
+Studying distributed systems, software architecture, system design, security, and the engineering trade-offs behind production software.
 
 ---
 
-## 🧠 unreasonably good at
+### `02 / technology`
 
-### ⚛️ Frontend *(the "ooh pretty" side)*
-`React` · `Next.js (App Router)` · `TypeScript` · `TailwindCSS` · `Framer Motion`
+\<p>\<b>Languages\</b>\</p>
 
-I make pixels behave. Component architecture, performance optimization, rendering strategies — the kind of stuff that makes Lighthouse give you a 100 and your designer stop crying.
+\<img src="[https://skillicons.dev/icons?i=ts,js,python,java,cs&theme=dark](https://skillicons.dev/icons?i=ts,js,python,java,cs\&theme=dark)" />
 
-### 🧩 Backend & Systems *(the "it works but no one knows why" side)*
-`Node.js` · `PostgreSQL` · `Supabase` · `API Design` · `Domain-Driven Architecture`
+\<p>\<b>Frontend & Application Engineering\</b>\</p>
 
-Auth flows, Row-Level Security, modular architecture. I write backend code that my future self can actually read. This is a flex because most devs can't read their own code from last Tuesday.
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css\&theme=dark)" />
 
-### 🧬 AI-Ready Development *(the "I talk to robots professionally" side)*
-`LLM Integration` · `Prompt Engineering` · `Agentic Design Patterns` · `AI-Powered Features`
+\<p>\<b>Backend & Data\</b>\</p>
 
-I build products where AI does the heavy lifting and I take the credit. The trick is prompt engineering so good that the AI thinks it's having original thoughts. It's not. Neither are we. Moving on.
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,supabase,prisma&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,supabase,prisma\&theme=dark)" />
 
-### ☁️ Cloud & DevOps *(the "it works on my machine AND yours" side)*
-`Azure AD` · `Vercel` · `CI/CD` · `Edge Functions` · `ISR` · `Server Components`
+\<p>\<b>AI & Machine Learning\</b>\</p>
 
-Identity engineering, CloudOps, and deployments that don't require a prayer circle. I push to main on Fridays. Fight me.
+\<img src="[https://skillicons.dev/icons?i=pytorch,sklearn,numpy&theme=dark](https://skillicons.dev/icons?i=pytorch,sklearn,numpy\&theme=dark)" />
 
-### 🕹️ XR & Game Dev *(the "wait, you do this too?" side)*
-`Unity 3D` · `Unreal Engine` · `XR Pipelines`
+\<p>\<b>Infrastructure & Developer Tools\</b>\</p>
 
-Because sometimes 2D doesn't cut it and I need another hobby to procrastinate with.
+\<img src="[https://skillicons.dev/icons?i=linux,docker,git,github,vscode,vercel&theme=dark](https://skillicons.dev/icons?i=linux,docker,git,github,vscode,vercel\&theme=dark)" />
 
 ---
 
-## 🛠️ hills I will confidently die on
+### `03 / engineering interests`
 
-- **System design & scalability** — *"it works for 10 users"* is not architecture, it's a prototype you're emotionally attached to
-- **Developer experience** — if your DX sucks, your product will too. I don't make the rules.
-- **Clean architecture** — spaghetti belongs on plates, not in codebases. Your `utils/helpers/misc/stuff.js` file is not "organized"
-- **Security-first engineering** — *"we'll add auth later"* is how breaches, lawsuits, and LinkedIn apology posts start
-- **Products that *actually* ship** — my graveyard of side projects is smaller than yours. Probably. Don't fact-check this.
+| Domain                | What interests me                                     |
+| --------------------- | ----------------------------------------------------- |
+| Backend Engineering   | API design, transactions, authentication, persistence |
+| AI Engineering        | LLMs, agents, RAG, evaluation, inference              |
+| Distributed Systems   | Reliability, consistency, scalability, communication  |
+| Software Architecture | Modularity, boundaries, maintainability               |
+| Cloud Engineering     | Deployment, infrastructure, observability             |
+| Developer Experience  | Tooling, automation, engineering workflows            |
 
----
+I particularly enjoy the intersection of these domains.
 
-## 📝 writing & breakdowns
-
-I document my journey, projects & technical breakdowns at  
-**[rahultalukdar.in](https://rahultalukdar.in)** — updated more often than my `node_modules`, less often than I'd like, and always at 2 AM because that's when the words hit different.
-
----
-
-## 📡 find me *(if you dare)*
-
-| Platform | Link | Vibe |
-|---|---|---|
-| 📸 Instagram | [@uncaughtexception](https://www.instagram.com/uncaughtexception/) | Yes, that's my handle. Yes, it's a JavaScript joke. No, it doesn't get laughs at parties. |
-| 💼 LinkedIn | [mr-talukdar](https://www.linkedin.com/in/mr-talukdar) | Where I pretend to be professional and write "Excited to announce..." posts |
-| 🌐 Portfolio | [rahultalukdar.in](https://rahultalukdar.in) | Dark mode only. Light mode is a personal attack on developers at 2 AM. |
-
-### 🎧 currently debugging to
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=muzkj37rlroouvoje2md7nxyn&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=true&hide_remaster=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=muzkj37rlroouvoje2md7nxyn&redirect=true)
+A system isn't interesting just because it uses an LLM or has a fancy frontend. It's interesting when all its components work together reliably.
 
 ---
 
-## 🧬 obligatory fun fact
+### `04 / beyond the terminal`
 
-My brain runs on **ADHD hyperfocus** — when something clicks, I build for hours without noticing time, hunger, or the fact that the sun has set, risen, and set again.
+\<details>
+\<summary>\<b>🏍️ The occasional escape velocity\</b>\</summary>
 
-**The cycle:**
-- Sit still for 14 hours coding → gain mass
-- 2-hour motorcycle ride through Bengal's finest potholes → burn mass
-- Celebrate fixing a bug with biryani → gain mass
-- Realize the bug was a missing semicolon → burn mass from sheer rage
-- Repeat until heat death of the universe
+Motorcycles, long rides, unfamiliar roads, and places where mobile networks mysteriously disappear.
+
+Sometimes the best debugging environment is somewhere without Wi-Fi.
+
+\</details>
+
+\<details>
+\<summary>\<b>🌱 Growing things\</b>\</summary>
+
+Gardening and Dendrobium orchids.
+
+There's something satisfying about engineering a system and growing something living. Both require patience, observation, and occasionally accepting that things don't work on your schedule.
+
+\</details>
+
+\<details> \<summary>\<b>🔬 Unnecessary scientific curiosity\</b>\</summary>
+
+I enjoy going down rabbit holes about physics, mathematics, AI, and how things work under the hood.
+
+One question can easily turn into an entire weekend experiment.
+
+\</details>
 
 ---
 
-## 📊 proof I actually commit code
+### `05 / coding activity`
 
-*(and don't just talk about it on Twitter)*
-<p align="center">
-  <img
-    src="https://wakatime.com/share/@ea79dfce-c61b-4b57-8dde-a0ed4a2e892b/c677ce8c-f898-47ce-9088-5e8de0755b0c.svg"
-    alt="WakaTime Coding Activity"
-    width="600"
-  />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://wakatime.com/share/@ea79dfce-c61b-4b57-8dde-a0ed4a2e892b/c677ce8c-f898-47ce-9088-5e8de0755b0c.svg](https://wakatime.com/share/@ea79dfce-c61b-4b57-8dde-a0ed4a2e892b/c677ce8c-f898-47ce-9088-5e8de0755b0c.svg)" width="100%" alt="WakaTime coding activity" />
+\</p>
 
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=mr-talukdar&show_icons=true&hide_border=true&bg_color=09090b&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mr-talukdar\&show_icons=true\&hide_border=true\&bg_color=09090b\&title_color=38bdf8\&icon_color=38bdf8\&text_color=cbd5e1\&rank_icon=github)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mr-talukdar&layout=compact&hide_border=true&bg_color=09090b&title_color=38bdf8&text_color=cbd5e1](https://github-readme-stats.vercel.app/api/top-langs/?username=mr-talukdar\&layout=compact\&hide_border=true\&bg_color=09090b\&title_color=38bdf8\&text_color=cbd5e1)" height="165" />
+\</p>
 
 ---
 
-<p align="center">
-  <code>while (alive) { eat(); code(); sleep(maybe); ride(); repeat(); }</code>
-</p>
-<p align="center">
-  <sub><i>"Engineering is not about writing code. It's about designing systems that survive reality, your PM's last-minute scope changes, and the occasional <code>rm -rf node_modules</code> when nothing makes sense anymore."</i></sub>
-</p>
-<p align="center">
-  <sub>📍 Kolkata, India — debugging from the City of Joy since day one.</sub>
-</p>
+### `06 / find me`
+
+\<p align="center">   \<a href="[https://rahultalukdar.in](https://rahultalukdar.in)">     \<img src="[https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge&logo=googlechrome&logoColor=38bdf8](https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge\&logo=googlechrome\&logoColor=38bdf8)" />   \</a>   \<a href="[https://www.linkedin.com/in/mr-talukdar](https://www.linkedin.com/in/mr-talukdar)">     \<img src="[https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=38bdf8](https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge\&logo=linkedin\&logoColor=38bdf8)" />   \</a>   \<a href="[https://www.instagram.com/uncaughtexception/](https://www.instagram.com/uncaughtexception/)">     \<img src="[https://img.shields.io/badge/Instagram-09090b?style=for-the-badge&logo=instagram&logoColor=38bdf8](https://img.shields.io/badge/Instagram-09090b?style=for-the-badge\&logo=instagram\&logoColor=38bdf8)" />   \</a> \</p>
+
+\<p align="center">   \<i>Building from Kolkata, India.\</i> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:155e75,100:09090b&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:155e75,100:09090b\&height=100\&section=footer)" width="100%" /> \</p>
+
+\<p align="center">   \<code>while (curious) { learn(); build(); experiment(); repeat(); }\</code> \</p>
+
+\<p align="center">   \<sub>Still figuring things out. That's kind of the point.\</sub> \</p>
